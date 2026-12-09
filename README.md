@@ -1,5 +1,7 @@
 # TrafficTracker
 
+English | [中文](README.zh.md)
+
 <p>
   <a href="https://github.com/fannshinnmiinndexi-hub/traffic-tracker/releases/latest"><img alt="Version 1.1" src="https://img.shields.io/badge/version-1.1-d97757?style=flat-square"></a>
   <img alt="Windows 10 and 11 x64, portable" src="https://img.shields.io/badge/Windows-10%20%7C%2011%20x64%2C%20portable-3b82c4?style=flat-square">
